@@ -1,4 +1,4 @@
-# Speech to Text to Notion
+<img src="https://raw.githubusercontent.com/IsaiahAnson/speech-to-text-notion/main/assets/banner.svg" width="100%" alt="Speech to Text to Notion, an automation by Isaiah Anson. Drop a voice memo in Drive, get a Notion page. Pipedream workflow, Whisper, GPT summary.">
 
 **Drop an audio file into a Google Drive folder → get a transcribed, AI-summarized page in Notion.**
 
